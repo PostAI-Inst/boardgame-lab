@@ -1,0 +1,18 @@
+:root { --serif: Georgia, 'Times New Roman', serif; --sans: Inter, system-ui, sans-serif; }
+.language { color:var(--mint); font-size:14px; padding:10px 4px; white-space:nowrap }
+.rail-item { letter-spacing:0 }
+.hero-copy h1 { letter-spacing:-.04em; line-height:1.04 }
+.hero-description { color:var(--muted); line-height:1.65 }
+.hotspot-label { white-space:normal; text-align:center; line-height:1.25; max-width:140px }
+.scene-location { max-width:86%; line-height:1.25 }
+.scene-location small { letter-spacing:.02em }
+h1,h2,h3,p,button,summary,dd { overflow-wrap:anywhere }
+@media(max-width:760px){
+  .hero-copy h1 { font-size:clamp(41px,11vw,62px) }
+  .hero-copy h1>span { display:inline; margin:0 }
+  .rail-item { font-size:clamp(10px,2.65vw,12px) }
+  .topbar { gap:6px }
+  .wordmark { letter-spacing:.04em }
+  .hotspot-label { max-width:27vw; padding:4px; font-size:10px }
+  .scene-caption { font-size:10px }
+}
